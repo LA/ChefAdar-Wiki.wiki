@@ -1,4 +1,4 @@
-# Profile Guide
+# How to set up profiles
 
 ## Google
 
