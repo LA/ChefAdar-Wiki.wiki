@@ -2,7 +2,7 @@
 
 ## Google
 * Obtain your Project ID by going to your cloud dashboard at https://console.cloud.google.com and finding Project ID under Project Info in the Dashboard
-* Visit https://console.cloud.google.com/apis/credentials/serviceaccountkey?_ga=2.68071955.-383682276.1526209794 and create a service account key with a JSON key type and save the file.
+* Visit https://console.cloud.google.com/apis/credentials/serviceaccountkey and create a service account key with a JSON key type and save the file.
 * Move the newly generated JSON file inside USERHOME/laproxies/google_creds
 * Put the Project ID in the Project ID field and put the name of the file in the Google Credentials Name field without the .json (Example: proxy-f093efa13746.json is entered as proxy-f093efa13746)
 
