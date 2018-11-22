@@ -1,6 +1,8 @@
 # How to set up profiles
 
 ## Google
+* Allow your proxies to connect by going to Navigation Menu -> VPC network -> Firewall Rules
+* Press 'Create Firewall Rule', choose any name you want (like "proxy"), use the Settings below, then press Create: ![Firewall Settings](https://cdn.discordapp.com/attachments/423600515293642754/515031515239940097/Screen_Shot_2018-11-21_at_11.08.05_PM.png)
 * Obtain your Project ID by going to your cloud dashboard at https://console.cloud.google.com and finding Project ID under Project Info in the Dashboard
 * Visit https://console.cloud.google.com/apis/credentials/serviceaccountkey and create a service account key with a JSON key type and save the file.
 * Move the newly generated JSON file inside USERHOME/laproxies/google_creds
