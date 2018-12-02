@@ -26,3 +26,4 @@ For more information:
 https://cloud.google.com/docs/authentication/production#obtaining_and_providing_service_account_credentials_manually  
 https://developers.linode.com/api/v4#section/Personal-Access-Token  
 https://www.upcloud.com/support/getting-started-upcloud-api/
+https://www.digitalocean.com/docs/api/create-personal-access-token/
