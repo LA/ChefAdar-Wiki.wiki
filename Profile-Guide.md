@@ -1,5 +1,10 @@
 # How to set up profiles
 
+## DigitalOcean
+* Visit: https://cloud.digitalocean.com/account/api/tokens
+* Generate New Personal access token with any name you want
+* Put the generated token in the Personal Access Token field in the tool
+
 ## Google
 * Allow your proxies to connect by going to Navigation Menu -> VPC network -> Firewall Rules
 * Press 'Create Firewall Rule', choose any name you want (like "proxy"), use the Settings below, then press Create: ![Firewall Settings](https://cdn.discordapp.com/attachments/514873602102001685/515037317145296897/Screen_Shot_2018-11-21_at_11.33.28_PM.png)
