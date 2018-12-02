@@ -8,10 +8,8 @@
 ## Google
 * Allow your proxies to connect by going to Navigation Menu -> VPC network -> Firewall Rules
 * Press 'Create Firewall Rule', choose any name you want (like "proxy"), use the Settings below, then press Create: ![Firewall Settings](https://cdn.discordapp.com/attachments/514873602102001685/515037317145296897/Screen_Shot_2018-11-21_at_11.33.28_PM.png)
-* Obtain your Project ID by going to your cloud dashboard at https://console.cloud.google.com and finding Project ID under Project Info in the Dashboard
 * Visit https://console.cloud.google.com/apis/credentials/serviceaccountkey and create a service account key with a JSON key type and save the file.
-* Move the newly generated JSON file inside USERHOME/laproxies/google_creds
-* Put the Project ID in the Project ID field and put the name of the file in the Google Credentials Name field without the .json (Example: proxy-f093efa13746.json is entered as proxy-f093efa13746)
+* Press Choose Google Credential File and select your newly created JSON file. The Project ID should auto fill. 
 
 ## Linode
 * Visit: https://cloud.linode.com/profile/tokens
