@@ -21,9 +21,16 @@
 * Create a new sub-account with Username, Email, Password. The options can be left default.
 * Use the login credentials (username/password) in the tool as API Login and API Password
 
+## Vultr
+* Visit: https://my.vultr.com/settings/#settingsapi
+* Generate New Personal Access Token
+* For ease of use, you can select "Allow All IPv4" and "Allow All IPv6" to make proxies work on all IP addresses, though you still auth with username/password:  
+![Access Control Settings](https://cdn.discordapp.com/attachments/426855681321336832/529285760994770966/Screen_Shot_2018-12-31_at_5.10.52_AM.png)
+* Put the generated token in the Personal Access Token field in the tool
 
 For more information:  
 https://cloud.google.com/docs/authentication/production#obtaining_and_providing_service_account_credentials_manually  
 https://developers.linode.com/api/v4#section/Personal-Access-Token  
-https://www.upcloud.com/support/getting-started-upcloud-api/
-https://www.digitalocean.com/docs/api/create-personal-access-token/
+https://www.upcloud.com/support/getting-started-upcloud-api/  
+https://www.digitalocean.com/docs/api/create-personal-access-token/  
+https://www.vultr.com/api/  
