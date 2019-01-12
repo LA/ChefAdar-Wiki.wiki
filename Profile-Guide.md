@@ -1,9 +1,22 @@
 # How to set up profiles
 
+## Amazon
+* Visit: https://console.aws.amazon.com
+* Go to My Security Credentials using the dropdown under your name. 
+
+![Security Credentials](https://cdn.discordapp.com/attachments/423600515293642754/533435992510693396/Screen_Shot_2019-01-11_at_4.02.10_PM.png)
+
+* Click _Access keys (access key ID and secret access key)_ to see a list of your access keys.
+* Press _Create New Access Key_
+![Access keys](https://cdn.discordapp.com/attachments/423600515293642754/533437029082726413/Screen_Shot_2019-01-11_at_4.08.19_PM.png)
+* Your access key and secret will be created. Press _Show Access Key_ to see them.
+![Created Access Keys](https://cdn.discordapp.com/attachments/423600515293642754/533438443309760532/Screen_Shot_2019-01-11_at_4.13.39_PM.png)
+* Put the Access Key ID and Secret Access Key in their respective fields in the tool.
+
 ## DigitalOcean
 * Visit: https://cloud.digitalocean.com/account/api/tokens
-* Generate New Personal access token with any name you want
-* Put the generated token in the Personal Access Token field in the tool
+* Generate New Personal access token with any name you want.
+* Put the generated token in the Personal Access Token field in the tool.
 
 ## Google
 * Allow your proxies to connect by going to Navigation Menu -> VPC network -> Firewall Rules
@@ -13,22 +26,23 @@
 
 ## Linode
 * Visit: https://cloud.linode.com/profile/tokens
-* Add a Personal Access Token with full access
-* Put the secret in the Personal Access Token field in the tool
+* Add a Personal Access Token with full access.
+* Put the secret in the Personal Access Token field in the tool.
 
 ## Upcloud
-* Sign into the Upcloud Dashboard then visit https://my.upcloud.com/account#t2 or go to My Account -> User Accounts 
+* Sign into the Upcloud Dashboard then visit https://my.upcloud.com/account#t2 or go to My Account -> User Accounts.
 * Create a new sub-account with Username, Email, Password. The options can be left default.
-* Use the login credentials (username/password) in the tool as API Login and API Password
+* Use the login credentials (username/password) in the tool as API Login and API Password.
 
 ## Vultr
 * Visit: https://my.vultr.com/settings/#settingsapi
 * Generate New Personal Access Token
 * For ease of use, you can select "Allow All IPv4" and "Allow All IPv6" to make proxies work on all IP addresses, though you still auth with username/password:  
 ![Access Control Settings](https://cdn.discordapp.com/attachments/426855681321336832/529285760994770966/Screen_Shot_2018-12-31_at_5.10.52_AM.png)
-* Put the generated token in the Personal Access Token field in the tool
+* Put the generated token in the Personal Access Token field in the tool.
 
 For more information:  
+https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html
 https://cloud.google.com/docs/authentication/production#obtaining_and_providing_service_account_credentials_manually  
 https://developers.linode.com/api/v4#section/Personal-Access-Token  
 https://www.upcloud.com/support/getting-started-upcloud-api/  
