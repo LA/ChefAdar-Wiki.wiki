@@ -1,5 +1,12 @@
 # How to set up profiles
 
+* [Amazon](#Amazon)
+* [DigitalOcean](#DigitalOcean)
+* [Google](#Google)
+* [Linode](#Linode)
+* [Upcloud](#Upcloud)
+* [Vultr](#Vultr)
+
 ## Amazon
 * Visit: https://console.aws.amazon.com
 * Go to My Security Credentials using the dropdown under your name. 
