@@ -44,6 +44,7 @@
 * Make sure your wallet has a balance in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary.
 * Grab your Personal Access Token from the _API_ section or by visiting: https://pantherproxies.com/my-account/api/ and press _Copy token_
 * Put the secret in the Personal Access Token field in the tool.
+* Pricing Guide: https://pantherproxies.com/la-proxies-pricing/
 
 ## Upcloud
 * Sign into the Upcloud Dashboard then visit https://my.upcloud.com/account#t2 or go to My Account -> User Accounts.
