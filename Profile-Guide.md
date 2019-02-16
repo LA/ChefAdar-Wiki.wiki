@@ -4,6 +4,7 @@
 * [DigitalOcean](#DigitalOcean)
 * [Google](#Google)
 * [Linode](#Linode)
+* [Panther](#Panther)
 * [Upcloud](#Upcloud)
 * [Vultr](#Vultr)
 
@@ -36,6 +37,12 @@
 ## Linode
 * Visit: https://cloud.linode.com/profile/tokens
 * Add a Personal Access Token with full access.
+* Put the secret in the Personal Access Token field in the tool.
+
+## Panther
+* Register or Log in at: https://pantherproxies.com/my-account/
+* Make sure your wallet has a balance in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary.
+* Grab your Personal Access Token from the _API_ section or by visiting: https://pantherproxies.com/my-account/api/ and press _Copy token_
 * Put the secret in the Personal Access Token field in the tool.
 
 ## Upcloud
