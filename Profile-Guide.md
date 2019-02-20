@@ -41,14 +41,15 @@
 
 ## Panther
 * Register or Log in at: https://pantherproxies.com/my-account/
-* Make sure your wallet has a balance in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary.
+* Make sure your wallet has a balance above 0 in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary, or else your proxies will be instantly deleted.
 * Grab your Personal Access Token from the _API_ section or by visiting: https://pantherproxies.com/my-account/api/ and press _Copy token_
 * Put the secret in the Personal Access Token field in the tool.
 * Pricing Guide: https://pantherproxies.com/la-proxies-pricing/
 
 ## Upcloud
 * Sign into the Upcloud Dashboard then visit https://my.upcloud.com/account#t2 or go to My Account -> User Accounts.
-* Create a new sub-account with Username, Email, Password. The options can be left default.
+* Create a new sub-account with Username, Email, Password, Telephone. Make sure to Allow API Connections from All Address.
+![Upcloud Guide](https://cdn.discordapp.com/attachments/514873602102001685/547862624964968555/Screen_Shot_2019-02-20_at_11.16.57_AM.png)
 * Use the login credentials (username/password) in the tool as API Login and API Password.
 
 ## Vultr
