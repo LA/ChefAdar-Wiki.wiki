@@ -41,8 +41,8 @@
 
 ## Panther
 * Register or Log in at: https://pantherproxies.com/my-account/
-* Make sure your wallet has a balance above 0 in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary, or else your proxies will be instantly deleted.
 * Grab your Personal Access Token from the _API_ section or by visiting: https://pantherproxies.com/my-account/api/ and press _Copy token_
+* Make sure your wallet has a balance above 0 in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary, or else your proxies will be instantly deleted.
 * Put the secret in the Personal Access Token field in the tool.
 * Pricing Guide: https://pantherproxies.com/la-proxies-pricing/
 
