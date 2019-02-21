@@ -48,7 +48,7 @@
 
 ## Upcloud
 * Sign into the Upcloud Dashboard then visit https://my.upcloud.com/account#t2 or go to My Account -> User Accounts.
-* Create a new sub-account with Username, Email, Password, Telephone. Make sure to Allow API Connections from All Address.
+* Create a new sub-account with Username, Email, Password, Telephone. Make sure to Allow API Connections from All addresses.
 ![Upcloud Guide](https://cdn.discordapp.com/attachments/514873602102001685/547862624964968555/Screen_Shot_2019-02-20_at_11.16.57_AM.png)
 * Use the login credentials (username/password) in the tool as API Login and API Password.
 
