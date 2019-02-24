@@ -41,9 +41,10 @@
 
 ## Panther
 * Register or Log in at: https://pantherproxies.com/my-account/
-* Grab your Personal Access Token from the _API_ section or by visiting: https://pantherproxies.com/my-account/api/ and press _Copy token_
+* Go to the _API_ section or visit: https://pantherproxies.com/my-account/api/. Enter the Group Code: **laproxies-hClTOjBPyQ** and press _Retrieve personal access token_.
+![Panther Retrieve Key](https://cdn.discordapp.com/attachments/495733511915831297/549155626777968640/Screen_Shot_2019-02-24_at_1.07.08_AM.png)
+* Press _Copy token_ to grab your access token and put it in the Personal Access Token field in the tool.
 * Make sure your wallet has a balance above 0 in the _My Wallet_ section or by visiting: https://pantherproxies.com/my-account/ and top-up if necessary, or else your proxies will be instantly deleted.
-* Put the secret in the Personal Access Token field in the tool.
 * Pricing Guide: https://pantherproxies.com/la-proxies-pricing/
 
 ## Upcloud
