@@ -22,6 +22,7 @@
 * Put the Access Key ID and Secret Access Key in their respective fields in the tool.
 
 ## DigitalOcean
+* Notice: DigitalOcean is known to ban accounts using servers for proxies. Only use accounts you are willing to lose.
 * Visit: https://cloud.digitalocean.com/account/api/tokens
 * Generate New Personal access token with any name you want.
 * Put the generated token in the Personal Access Token field in the tool.
@@ -54,6 +55,7 @@
 * Use the login credentials (username/password) in the tool as API Login and API Password.
 
 ## Vultr
+* Notice: Vultr is known to ban accounts using servers for proxies. Only use accounts you are willing to lose.
 * Visit: https://my.vultr.com/settings/#settingsapi
 * Generate New Personal Access Token
 * For ease of use, you can select "Allow All IPv4" and "Allow All IPv6" to make proxies work on all IP addresses, though you still auth with username/password:  
