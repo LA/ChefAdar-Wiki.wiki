@@ -30,8 +30,6 @@
 ## Google
 * Visit: https://console.cloud.google.com and make sure you are on the project you intend to use.
 ![Project Header](https://cdn.discordapp.com/attachments/500413933543358464/536230462729879553/Screen_Shot_2019-01-19_at_9.08.50_AM.png)
-* Allow your proxies to connect by going to Top Left Menu -> Networking Section -> VPC network -> Firewall Rules
-* Press 'Create Firewall Rule', choose any name you want (like "proxy"), use the Settings below, then press Create: ![Firewall Settings](https://cdn.discordapp.com/attachments/514873602102001685/515037317145296897/Screen_Shot_2018-11-21_at_11.33.28_PM.png)
 * Visit https://console.cloud.google.com/apis/credentials/serviceaccountkey and create a service account key with a JSON key type and save the file.
 * Press Choose Google Credential File and select your newly created JSON file. The Project ID should auto fill. 
 
