@@ -1,6 +1,7 @@
 # How to set up profiles
 
 * [Amazon](#Amazon)
+* [Atlantic](#Atlantic)
 * [DigitalOcean](#DigitalOcean)
 * [Google](#Google)
 * [Linode](#Linode)
@@ -20,6 +21,13 @@
 * Your access key and secret will be created. Press _Show Access Key_ to see them.
 ![Created Access Keys](https://cdn.discordapp.com/attachments/423600515293642754/533438443309760532/Screen_Shot_2019-01-11_at_4.13.39_PM.png)
 * Put the Access Key ID and Secret Access Key in their respective fields in the tool.
+
+## Atlantic
+* Notice: Atlantic seems to have a terrible automated system that suspends your billing pretty soon after creation, but e-mailing (as well as maybe calling) support should get you sorted within a few hours.
+* Visit: https://cloud.atlantic.net/?page=account and scroll down to _API Information_.
+* Enable API usage if it's not already enabled.
+![API Information](https://cdn.discordapp.com/attachments/495733511915831297/572699982889484309/Screen_Shot_2019-04-30_at_01.24.17.png)
+* Put the Public Key and Private key in their respective fields in the tool.
 
 ## DigitalOcean
 * Notice: DigitalOcean is known to ban accounts using servers for proxies. Only use accounts you are willing to lose.
