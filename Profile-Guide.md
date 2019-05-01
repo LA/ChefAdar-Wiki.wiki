@@ -1,5 +1,7 @@
 # How to set up profiles
 
+### WARNING: Make sure to confirm after deleting that all proxies are removed from the respective websites. Things happen, and you don't want to wake up to a $60 charge because 2 proxies weren't deleted.
+
 * [Amazon](#Amazon)
 * [Atlantic](#Atlantic)
 * [DigitalOcean](#DigitalOcean)
