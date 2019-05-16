@@ -71,7 +71,8 @@
 ![Access Control Settings](https://cdn.discordapp.com/attachments/426855681321336832/529285760994770966/Screen_Shot_2018-12-31_at_5.10.52_AM.png)
 * Put the generated token in the Personal Access Token field in the tool.
 
-For more information:  
+For more information:
+https://www.atlantic.net/docs/api/#authentication  
 https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html
 https://cloud.google.com/docs/authentication/production#obtaining_and_providing_service_account_credentials_manually  
 https://developers.linode.com/api/v4#section/Personal-Access-Token  
