@@ -12,6 +12,7 @@
 * [Vultr](#Vultr)
 
 ## Amazon
+* Notice: You might need to visit [this URL](https://portal.aws.amazon.com/billing/signup?type=resubscribe#/resubscribed) to activate your AWS account before generating.
 * Visit: https://console.aws.amazon.com
 * Go to My Security Credentials using the dropdown under your name. 
 
