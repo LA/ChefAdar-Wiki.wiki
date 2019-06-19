@@ -1,6 +1,8 @@
-# How to set up profiles
+# How To Setup Profiles
 
-### WARNING: Make sure to confirm after deleting that all proxies are removed from the respective websites. Things happen, and you don't want to wake up to a $60 charge because 2 proxies weren't deleted.
+### DO NOT CREATE ANY PROXIES BEFORE UNDERSTANDING THE WARNINGS BELOW
+#### 1. Make sure to confirm after deleting that all proxies are removed from the respective websites. Things happen (connection issues or site-based errors), and you don't want to wake up to a $60 charge because 2 proxies weren't deleted.
+#### 2. For some sites, such as DigitalOcean, proxies can be created successfully but take a couple minutes to become Live. Patience will resolve this issue.
 
 * [Amazon](#Amazon)
 * [Atlantic](#Atlantic)
