@@ -4,6 +4,7 @@
 #### 1. Make sure to confirm after deleting that all proxies are removed from the respective websites. Things happen (connection issues or site-based errors), and you don't want to wake up to a $60 charge because 2 proxies weren't deleted.
 #### 2. For some sites, such as DigitalOcean, proxies can be created successfully but take a couple minutes to become Live. Patience will resolve this issue.
 
+* [Alibaba](#Alibaba)
 * [Amazon](#Amazon)
 * [Atlantic](#Atlantic)
 * [DigitalOcean](#DigitalOcean)
@@ -12,6 +13,15 @@
 * [Panther](#Panther)
 * [Upcloud](#Upcloud)
 * [Vultr](#Vultr)
+
+## Alibaba
+* Sign Up At: https://us.alibabacloud.com/  
+* Visit: https://home-intl.console.aliyun.com  
+* Select _AccessKey_ under the dropdown in the top right corner.
+![AccessKey](https://cdn.discordapp.com/attachments/495733511915831297/597997219957833748/Screen_Shot_2019-07-08_at_20.44.09.png)
+* Ignore the security message ;p and select _Continue to manage AccessKey_.  
+* Select the _Create AccessKey_ button.  
+* Put the AccessKeyID and AccessKeySecret in their respective fields in the tool.
 
 ## Amazon
 * Notice: You might need to visit [this URL](https://portal.aws.amazon.com/billing/signup?type=resubscribe#/resubscribed) to activate your AWS account before generating.
