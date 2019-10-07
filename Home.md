@@ -1,3 +1,3 @@
 Welcome to the Chef Adar™️ Official Wiki.
 
-Please refer all questions and suggestions to @adarbutel on Twitter: https://twitter.com/adarbutel
+Please refer all questions and suggestions to [@adarbutel](https://twitter.com/adarbutel) on Twitter.
