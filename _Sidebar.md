@@ -1,7 +1,7 @@
   * [Home](./Home)
   * Bot
-    * [Captcha Harvesting](./Bot%3A-Captcha-Harvesting)
     * [Downloading & Updating](./Bot%3A-Downloading-&-Updating)
+    * [Captcha Harvesting](./Bot%3A-Captcha-Harvesting)
     * [Task Setup](./Bot%3A-Task-Setup)
   * Tool
     * [Profile Guide](./Tool%3A-Profile-Guide)
