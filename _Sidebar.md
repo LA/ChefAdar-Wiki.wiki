@@ -2,6 +2,7 @@
   * Bot
     * [Downloading & Updating](./Bot%3A-Downloading-&-Updating)
     * [Captcha Harvesting](./Bot%3A-Captcha-Harvesting)
+    * [CSV Importing](./Bot%3A-CSV-Importing)
     * [Task Setup](./Bot%3A-Task-Setup)
   * Tool
     * [Profile Guide](./Tool%3A-Profile-Guide)
