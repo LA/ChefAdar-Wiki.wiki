@@ -1,4 +1,4 @@
-In USA, Captcha Bypass seems to be working consistently, as long as you have a checkout delay around 1500-2500+. In EU and JP, captchas are required to check out.
+In USA, Captcha Bypass seems to be working consistently, as long as you have a checkout delay around 1500-2500+. In EU and JP, captcha bypass does not work.
 
 To get started:
 
